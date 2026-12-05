@@ -289,7 +289,7 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Refuge Pointe, Arathi"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
         ["Southshore, Hillsbrad"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
         ["Aerie Peak, The Hinterlands"] = {"Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad"},
-        ["Chillwind Camp, Western Plaguelands"] = {"Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad"},
+        ["Chillwind Camp, Western Plaguelands"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
         ["Light's Hope Chapel, Eastern Plaguelands"] = {"Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad", "Chillwind Camp, Western Plaguelands"},
         ["Thorium Point, Searing Gorge"] = {"Ironforge, Dun Morogh"},
         ["Booty Bay, Stranglethorn"] = {},  -- read from the Emberveil flight map
@@ -297,9 +297,10 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Darkshire, Duskwood"] = {},
         ["Ironforge, Dun Morogh"] = {},
         ["Lakeshire, Redridge"] = {},
-        ["Morgan's Vigil, Burning Steppes"] = {"Lakeshire, Redridge"},
+        ["Morgan's Vigil, Burning Steppes"] = {},  -- read from the Emberveil flight map
         ["Thelsamar, Loch Modan"] = {"Ironforge, Dun Morogh"},
         ["Menethil Harbor, Wetlands"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Sentinel Hill, Westfall"] = {},  -- read from the Emberveil flight map
     },
 
     ["Ironforge, Dun Morogh"] = {
@@ -310,20 +311,21 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Sentinel Hill, Westfall"] = {"Stormwind, Elwynn"},
         ["Southshore, Hillsbrad"] = {},
         ["Aerie Peak, The Hinterlands"] = {"Menethil Harbor, Wetlands", "Southshore, Hillsbrad"},
-        ["Chillwind Camp, Western Plaguelands"] = {"Menethil Harbor, Wetlands", "Southshore, Hillsbrad", "Aerie Peak, The Hinterlands"},
+        ["Chillwind Camp, Western Plaguelands"] = {},  -- read from the Emberveil flight map
         ["Darkshire, Duskwood"] = {"Stormwind, Elwynn"},
         ["Lakeshire, Redridge"] = {"Stormwind, Elwynn"},
-        ["Morgan's Vigil, Burning Steppes"] = {"Stormwind, Elwynn", "Lakeshire, Redridge"},
+        ["Morgan's Vigil, Burning Steppes"] = {"Stormwind, Elwynn"},  -- read from the Emberveil flight map
         ["Thelsamar, Loch Modan"] = {},
         ["Stormwind, Elwynn"] = {},
         ["Menethil Harbor, Wetlands"] = {},
+        ["Thorium Point, Searing Gorge"] = {},  -- read from the Emberveil flight map
     },
 
     ["Menethil Harbor, Wetlands"] = {
         ["Booty Bay, Stranglethorn"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},
         ["Light's Hope Chapel, Eastern Plaguelands"] = {"Southshore, Hillsbrad", "Chillwind Camp, Western Plaguelands"},
         ["Nethergarde Keep, Blasted Lands"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn", "Darkshire, Duskwood"},
-        ["Sentinel Hill, Westfall"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},
+        ["Sentinel Hill, Westfall"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
         ["Stormwind, Elwynn"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh"},
         ["Thorium Point, Searing Gorge"] = {"Ironforge, Dun Morogh"},
         ["Thelsamar, Loch Modan"] = {},
@@ -332,56 +334,63 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Southshore, Hillsbrad"] = {},  -- read from the Emberveil flight map
         ["Refuge Pointe, Arathi"] = {},  -- read from the Emberveil flight map
         ["Darkshire, Duskwood"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Morgan's Vigil, Burning Steppes"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
     },
 
     ["Darkshire, Duskwood"] = {
         ["Aerie Peak, The Hinterlands"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad"},
-        ["Ironforge, Dun Morogh"] = {"Stormwind, Elwynn"},
+        ["Ironforge, Dun Morogh"] = {"Sentinel Hill, Westfall", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
         ["Light's Hope Chapel, Eastern Plaguelands"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad", "Chillwind Camp, Western Plaguelands"},
-        ["Menethil Harbor, Wetlands"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},
-        ["Refuge Pointe, Arathi"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
-        ["Southshore, Hillsbrad"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
-        ["Thelsamar, Loch Modan"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},
+        ["Menethil Harbor, Wetlands"] = {"Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Refuge Pointe, Arathi"] = {"Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Southshore, Hillsbrad"] = {"Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Thelsamar, Loch Modan"] = {"Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
         ["Thorium Point, Searing Gorge"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},
         ["Booty Bay, Stranglethorn"] = {},  -- read from the Emberveil flight map
         ["Lakeshire, Redridge"] = {},  -- read from the Emberveil flight map
         ["Stormwind, Elwynn"] = {},  -- read from the Emberveil flight map
+        ["Sentinel Hill, Westfall"] = {},  -- read from the Emberveil flight map
     },
 
     ["Booty Bay, Stranglethorn"] = {
         ["Aerie Peak, The Hinterlands"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad"},
-        ["Chillwind Camp, Western Plaguelands"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad"},
-        ["Ironforge, Dun Morogh"] = {"Stormwind, Elwynn"},
-        ["Lakeshire, Redridge"] = {"Stormwind, Elwynn"},
+        ["Chillwind Camp, Western Plaguelands"] = {"Darkshire, Duskwood", "Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Ironforge, Dun Morogh"] = {"Darkshire, Duskwood", "Sentinel Hill, Westfall", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Lakeshire, Redridge"] = {"Darkshire, Duskwood"},  -- read from the Emberveil flight map
         ["Light's Hope Chapel, Eastern Plaguelands"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad", "Chillwind Camp, Western Plaguelands"},
-        ["Menethil Harbor, Wetlands"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},
-        ["Morgan's Vigil, Burning Steppes"] = {"Darkshire, Duskwood"},
+        ["Menethil Harbor, Wetlands"] = {"Darkshire, Duskwood", "Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Morgan's Vigil, Burning Steppes"] = {"Darkshire, Duskwood", "Lakeshire, Redridge"},  -- read from the Emberveil flight map
         ["Nethergarde Keep, Blasted Lands"] = {"Darkshire, Duskwood"},
-        ["Refuge Pointe, Arathi"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh", "Menethil Harbor, Wetlands"},
-        ["Sentinel Hill, Westfall"] = {"Stormwind, Elwynn"},
-        ["Southshore, Hillsbrad"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh", "Menethil Harbor, Wetlands"},
+        ["Refuge Pointe, Arathi"] = {"Darkshire, Duskwood", "Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Sentinel Hill, Westfall"] = {},  -- read from the Emberveil flight map
+        ["Southshore, Hillsbrad"] = {"Darkshire, Duskwood", "Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
         ["Stormwind, Elwynn"] = {},
-        ["Thelsamar, Loch Modan"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},
-        ["Thorium Point, Searing Gorge"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},
+        ["Thelsamar, Loch Modan"] = {"Darkshire, Duskwood", "Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Thorium Point, Searing Gorge"] = {"Darkshire, Duskwood", "Sentinel Hill, Westfall", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Darkshire, Duskwood"] = {},  -- read from the Emberveil flight map
     },
 
     ["Refuge Pointe, Arathi"] = {
         ["Booty Bay, Stranglethorn"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},
         ["Light's Hope Chapel, Eastern Plaguelands"] = {"Southshore, Hillsbrad", "Chillwind Camp, Western Plaguelands"},
         ["Nethergarde Keep, Blasted Lands"] = {"Menethil Harbor, Wetlands", "Ironforge, Dun Morogh", "Stormwind, Elwynn", "Darkshire, Duskwood"},
-        ["Sentinel Hill, Westfall"] = {"Menethil Harbor, Wetlands", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},
+        ["Sentinel Hill, Westfall"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
         ["Stormwind, Elwynn"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh"},
         ["Thorium Point, Searing Gorge"] = {"Menethil Harbor, Wetlands", "Ironforge, Dun Morogh"},
         ["Thelsamar, Loch Modan"] = {},
         ["Lakeshire, Redridge"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},
         ["Menethil Harbor, Wetlands"] = {},
         ["Ironforge, Dun Morogh"] = {},
+        ["Chillwind Camp, Western Plaguelands"] = {"Southshore, Hillsbrad"},  -- read from the Emberveil flight map
+        ["Darkshire, Duskwood"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Morgan's Vigil, Burning Steppes"] = {"Thelsamar, Loch Modan", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Southshore, Hillsbrad"] = {},  -- read from the Emberveil flight map
     },
 
     ["Southshore, Hillsbrad"] = {
         ["Booty Bay, Stranglethorn"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},
         ["Nethergarde Keep, Blasted Lands"] = {"Menethil Harbor, Wetlands", "Ironforge, Dun Morogh", "Stormwind, Elwynn", "Darkshire, Duskwood"},
-        ["Sentinel Hill, Westfall"] = {"Menethil Harbor, Wetlands", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},
+        ["Sentinel Hill, Westfall"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
         ["Stormwind, Elwynn"] = {"Ironforge, Dun Morogh"},
         ["Thorium Point, Searing Gorge"] = {"Menethil Harbor, Wetlands", "Ironforge, Dun Morogh"},
         ["Thelsamar, Loch Modan"] = {"Ironforge, Dun Morogh"},
@@ -389,6 +398,9 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Lakeshire, Redridge"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},
         ["Menethil Harbor, Wetlands"] = {},
         ["Ironforge, Dun Morogh"] = {},
+        ["Darkshire, Duskwood"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Chillwind Camp, Western Plaguelands"] = {},  -- read from the Emberveil flight map
+        ["Morgan's Vigil, Burning Steppes"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
     },
 
     ["Aerie Peak, The Hinterlands"] = {
@@ -400,11 +412,19 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
     },
 
     ["Chillwind Camp, Western Plaguelands"] = {
-        ["Booty Bay, Stranglethorn"] = {"Southshore, Hillsbrad", "Menethil Harbor, Wetlands", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},
+        ["Booty Bay, Stranglethorn"] = {"Southshore, Hillsbrad", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
         ["Nethergarde Keep, Blasted Lands"] = {"Southshore, Hillsbrad", "Menethil Harbor, Wetlands", "Ironforge, Dun Morogh", "Stormwind, Elwynn", "Darkshire, Duskwood"},
-        ["Sentinel Hill, Westfall"] = {"Southshore, Hillsbrad", "Menethil Harbor, Wetlands", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},
-        ["Stormwind, Elwynn"] = {"Southshore, Hillsbrad", "Menethil Harbor, Wetlands", "Ironforge, Dun Morogh"},
+        ["Sentinel Hill, Westfall"] = {"Southshore, Hillsbrad", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Stormwind, Elwynn"] = {"Southshore, Hillsbrad", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
         ["Thorium Point, Searing Gorge"] = {"Southshore, Hillsbrad", "Menethil Harbor, Wetlands", "Ironforge, Dun Morogh"},
+        ["Lakeshire, Redridge"] = {"Southshore, Hillsbrad", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Menethil Harbor, Wetlands"] = {"Southshore, Hillsbrad"},  -- read from the Emberveil flight map
+        ["Thelsamar, Loch Modan"] = {"Southshore, Hillsbrad", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Refuge Pointe, Arathi"] = {"Southshore, Hillsbrad"},  -- read from the Emberveil flight map
+        ["Darkshire, Duskwood"] = {"Southshore, Hillsbrad", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Ironforge, Dun Morogh"] = {},  -- read from the Emberveil flight map
+        ["Morgan's Vigil, Burning Steppes"] = {"Southshore, Hillsbrad", "Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Southshore, Hillsbrad"] = {},  -- read from the Emberveil flight map
     },
 
     ["Light's Hope Chapel, Eastern Plaguelands"] = {
@@ -416,11 +436,18 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
     },
 
     ["Morgan's Vigil, Burning Steppes"] = {
-        ["Booty Bay, Stranglethorn"] = {"Lakeshire, Redridge", "Darkshire, Duskwood"},
+        ["Booty Bay, Stranglethorn"] = {"Lakeshire, Redridge", "Sentinel Hill, Westfall"},  -- read from the Emberveil flight map
         ["Nethergarde Keep, Blasted Lands"] = {"Lakeshire, Redridge", "Darkshire, Duskwood"},
-        ["Sentinel Hill, Westfall"] = {"Lakeshire, Redridge", "Stormwind, Elwynn"},
-        ["Thelsamar, Loch Modan"] = {"Ironforge, Dun Morogh"},
+        ["Sentinel Hill, Westfall"] = {"Lakeshire, Redridge"},  -- read from the Emberveil flight map
+        ["Thelsamar, Loch Modan"] = {"Lakeshire, Redridge", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
         ["Thorium Point, Searing Gorge"] = {"Ironforge, Dun Morogh"},
+        ["Lakeshire, Redridge"] = {},  -- read from the Emberveil flight map
+        ["Menethil Harbor, Wetlands"] = {"Lakeshire, Redridge", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Refuge Pointe, Arathi"] = {"Lakeshire, Redridge", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Darkshire, Duskwood"] = {"Lakeshire, Redridge"},  -- read from the Emberveil flight map
+        ["Ironforge, Dun Morogh"] = {"Lakeshire, Redridge", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Stormwind, Elwynn"] = {},  -- read from the Emberveil flight map
+        ["Southshore, Hillsbrad"] = {"Lakeshire, Redridge", "Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
     },
 
     ["Nethergarde Keep, Blasted Lands"] = {
@@ -443,6 +470,16 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Light's Hope Chapel, Eastern Plaguelands"] = {"Ironforge, Dun Morogh", "Menethil Harbor, Wetlands", "Southshore, Hillsbrad", "Chillwind Camp, Western Plaguelands"},
         ["Nethergarde Keep, Blasted Lands"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn", "Darkshire, Duskwood"},
         ["Sentinel Hill, Westfall"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},
+        ["Lakeshire, Redridge"] = {"Morgan's Vigil, Burning Steppes"},  -- read from the Emberveil flight map
+        ["Menethil Harbor, Wetlands"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Chillwind Camp, Western Plaguelands"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Thelsamar, Loch Modan"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Refuge Pointe, Arathi"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Darkshire, Duskwood"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Ironforge, Dun Morogh"] = {},  -- read from the Emberveil flight map
+        ["Stormwind, Elwynn"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Morgan's Vigil, Burning Steppes"] = {},  -- read from the Emberveil flight map
+        ["Southshore, Hillsbrad"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
     },
 
     -- Kalimdor: fallback only. FlyTimes reads the real hops from the flight
@@ -532,19 +569,20 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Talrendis Point, Azshara"] = {"Theramore, Dustwallow Marsh"},
     },
     ["Marshal's Refuge, Un'Goro Crater"] = {
-        ["Astranaar, Ashenvale"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh", "Talrendis Point, Azshara"},
-        ["Auberdine, Darkshore"] = {"Cenarion Hold, Silithus", "Feathermoon, Feralas"},
+        ["Astranaar, Ashenvale"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh", "Auberdine, Darkshore"},  -- read from the Emberveil flight map
+        ["Auberdine, Darkshore"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh"},  -- read from the Emberveil flight map
         ["Everlook, Winterspring"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh", "Talrendis Point, Azshara"},
-        ["Feathermoon, Feralas"] = {"Cenarion Hold, Silithus"},
+        ["Feathermoon, Feralas"] = {"Gadgetzan, Tanaris", "Thalanaar, Feralas"},  -- read from the Emberveil flight map
         ["Nighthaven, Moonglade"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh", "Talrendis Point, Azshara", "Everlook, Winterspring"},
-        ["Nijel's Point, Desolace"] = {"Cenarion Hold, Silithus", "Feathermoon, Feralas"},
+        ["Nijel's Point, Desolace"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh"},  -- read from the Emberveil flight map
         ["Ratchet, The Barrens"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh"},
-        ["Rut'theran Village, Teldrassil"] = {"Cenarion Hold, Silithus", "Feathermoon, Feralas", "Auberdine, Darkshore"},
-        ["Stonetalon Peak, Stonetalon Mountains"] = {"Cenarion Hold, Silithus", "Feathermoon, Feralas", "Nijel's Point, Desolace"},
+        ["Rut'theran Village, Teldrassil"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh", "Auberdine, Darkshore"},  -- read from the Emberveil flight map
+        ["Stonetalon Peak, Stonetalon Mountains"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh", "Nijel's Point, Desolace"},  -- read from the Emberveil flight map
         ["Talonbranch Glade, Felwood"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh", "Talrendis Point, Azshara"},
         ["Talrendis Point, Azshara"] = {"Gadgetzan, Tanaris", "Theramore, Dustwallow Marsh"},
         ["Thalanaar, Feralas"] = {"Gadgetzan, Tanaris"},
         ["Theramore, Dustwallow Marsh"] = {"Gadgetzan, Tanaris"},
+        ["Gadgetzan, Tanaris"] = {},  -- read from the Emberveil flight map
     },
     ["Nighthaven, Moonglade"] = {
         ["Astranaar, Ashenvale"] = {"Auberdine, Darkshore"},
@@ -570,7 +608,11 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Rut'theran Village, Teldrassil"] = {"Auberdine, Darkshore"},
         ["Talonbranch Glade, Felwood"] = {"Auberdine, Darkshore"},
         ["Talrendis Point, Azshara"] = {"Stonetalon Peak, Stonetalon Mountains", "Astranaar, Ashenvale"},
-        ["Thalanaar, Feralas"] = {"Feathermoon, Feralas"},
+        ["Thalanaar, Feralas"] = {"Theramore, Dustwallow Marsh"},  -- read from the Emberveil flight map
+        ["Feathermoon, Feralas"] = {},  -- read from the Emberveil flight map
+        ["Auberdine, Darkshore"] = {},  -- read from the Emberveil flight map
+        ["Theramore, Dustwallow Marsh"] = {},  -- read from the Emberveil flight map
+        ["Stonetalon Peak, Stonetalon Mountains"] = {},  -- read from the Emberveil flight map
     },
     ["Ratchet, The Barrens"] = {
         ["Astranaar, Ashenvale"] = {"Theramore, Dustwallow Marsh", "Auberdine, Darkshore"},
@@ -583,7 +625,7 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Nighthaven, Moonglade"] = {"Talrendis Point, Azshara", "Everlook, Winterspring"},
         ["Nijel's Point, Desolace"] = {"Theramore, Dustwallow Marsh"},
         ["Rut'theran Village, Teldrassil"] = {"Theramore, Dustwallow Marsh", "Auberdine, Darkshore"},
-        ["Stonetalon Peak, Stonetalon Mountains"] = {"Theramore, Dustwallow Marsh", "Auberdine, Darkshore"},
+        ["Stonetalon Peak, Stonetalon Mountains"] = {"Theramore, Dustwallow Marsh", "Nijel's Point, Desolace"},  -- read from the Emberveil flight map
         ["Talonbranch Glade, Felwood"] = {"Talrendis Point, Azshara"},
         ["Thalanaar, Feralas"] = {"Theramore, Dustwallow Marsh"},
         ["Theramore, Dustwallow Marsh"] = {},
@@ -596,12 +638,13 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Gadgetzan, Tanaris"] = {"Auberdine, Darkshore", "Talrendis Point, Azshara", "Theramore, Dustwallow Marsh"},
         ["Marshal's Refuge, Un'Goro Crater"] = {"Auberdine, Darkshore", "Feathermoon, Feralas", "Cenarion Hold, Silithus"},
         ["Nijel's Point, Desolace"] = {"Auberdine, Darkshore"},
-        ["Ratchet, The Barrens"] = {"Auberdine, Darkshore", "Talrendis Point, Azshara"},
+        ["Ratchet, The Barrens"] = {"Auberdine, Darkshore", "Theramore, Dustwallow Marsh"},  -- read from the Emberveil flight map
         ["Stonetalon Peak, Stonetalon Mountains"] = {"Auberdine, Darkshore"},
         ["Talonbranch Glade, Felwood"] = {"Auberdine, Darkshore"},
         ["Talrendis Point, Azshara"] = {"Auberdine, Darkshore"},
         ["Thalanaar, Feralas"] = {"Auberdine, Darkshore", "Feathermoon, Feralas"},
-        ["Theramore, Dustwallow Marsh"] = {"Auberdine, Darkshore", "Talrendis Point, Azshara"},
+        ["Theramore, Dustwallow Marsh"] = {"Auberdine, Darkshore"},  -- read from the Emberveil flight map
+        ["Auberdine, Darkshore"] = {},  -- read from the Emberveil flight map
     },
     ["Stonetalon Peak, Stonetalon Mountains"] = {
         ["Cenarion Hold, Silithus"] = {"Nijel's Point, Desolace", "Feathermoon, Feralas"},
@@ -656,16 +699,20 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Talrendis Point, Azshara"] = {"Theramore, Dustwallow Marsh"},
     },
     ["Theramore, Dustwallow Marsh"] = {
-        ["Astranaar, Ashenvale"] = {"Talrendis Point, Azshara"},
-        ["Auberdine, Darkshore"] = {"Talrendis Point, Azshara"},
+        ["Astranaar, Ashenvale"] = {"Auberdine, Darkshore"},  -- read from the Emberveil flight map
+        ["Auberdine, Darkshore"] = {},  -- read from the Emberveil flight map
         ["Cenarion Hold, Silithus"] = {"Gadgetzan, Tanaris"},
         ["Everlook, Winterspring"] = {"Talrendis Point, Azshara"},
         ["Feathermoon, Feralas"] = {"Thalanaar, Feralas"},
         ["Marshal's Refuge, Un'Goro Crater"] = {"Gadgetzan, Tanaris"},
         ["Nighthaven, Moonglade"] = {"Talrendis Point, Azshara", "Everlook, Winterspring"},
-        ["Rut'theran Village, Teldrassil"] = {"Talrendis Point, Azshara", "Auberdine, Darkshore"},
+        ["Rut'theran Village, Teldrassil"] = {"Auberdine, Darkshore"},  -- read from the Emberveil flight map
         ["Stonetalon Peak, Stonetalon Mountains"] = {"Nijel's Point, Desolace"},
         ["Talonbranch Glade, Felwood"] = {"Talrendis Point, Azshara"},
+        ["Thalanaar, Feralas"] = {},  -- read from the Emberveil flight map
+        ["Gadgetzan, Tanaris"] = {},  -- read from the Emberveil flight map
+        ["Nijel's Point, Desolace"] = {},  -- read from the Emberveil flight map
+        ["Ratchet, The Barrens"] = {},  -- read from the Emberveil flight map
     },
 
     ["Sentinel Hill, Westfall"] = {
@@ -678,5 +725,20 @@ FlyTimes.FlightRoutes["CLASSIC"]["Alliance"] = {
         ["Refuge Pointe, Arathi"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
         ["Darkshire, Duskwood"] = {},  -- read from the Emberveil flight map
         ["Menethil Harbor, Wetlands"] = {"Stormwind, Elwynn", "Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+    },
+
+    ["Thelsamar, Loch Modan"] = {
+        ["Lakeshire, Redridge"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Menethil Harbor, Wetlands"] = {},  -- read from the Emberveil flight map
+        ["Sentinel Hill, Westfall"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Booty Bay, Stranglethorn"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Morgan's Vigil, Burning Steppes"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Chillwind Camp, Western Plaguelands"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Refuge Pointe, Arathi"] = {},  -- read from the Emberveil flight map
+        ["Darkshire, Duskwood"] = {"Ironforge, Dun Morogh", "Stormwind, Elwynn"},  -- read from the Emberveil flight map
+        ["Ironforge, Dun Morogh"] = {},  -- read from the Emberveil flight map
+        ["Stormwind, Elwynn"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Thorium Point, Searing Gorge"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
+        ["Southshore, Hillsbrad"] = {"Ironforge, Dun Morogh"},  -- read from the Emberveil flight map
     },
 }
