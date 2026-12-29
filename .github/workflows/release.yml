@@ -2,7 +2,7 @@ name: Auto Build and Release
 
 on:
   push:
-    branches: [ FlyTimes ]
+    branches: [ main ]
   workflow_dispatch:  
 
 permissions:
