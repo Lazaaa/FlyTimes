@@ -3,6 +3,7 @@ name: Auto Build and Release
 on:
   push:
     branches: [ main ]
+    paths-ignore: [ '**.md' ]
   workflow_dispatch:  
 
 permissions:
@@ -17,14 +18,28 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Verziószám generálása
+      # A kiadás az addon verzióját kapja (FlyTimes.toc). Ha az a verzió már
+      # megjelent, az utolsó számot lépteti: 1.2.3 -> 1.2.4
+      - name: Verziószám kiolvasása
         id: version
         run: |
-          BASE_VERSION="v1.0"
-          PATCH="${{ github.run_number }}"
-          VERSION="${BASE_VERSION}.${PATCH}"
-          echo "tag=${VERSION}" >> $GITHUB_OUTPUT
-          echo "name=Release ${VERSION}" >> $GITHUB_OUTPUT
+          VERSION=$(grep -m1 '^## Version:' FlyTimes.toc | sed 's/^## Version:[[:space:]]*//; s/-ev.*//' | tr -d '\r[:space:]')
+          if [ -z "$VERSION" ]; then echo "Nincs verzió a TOC-ban" >&2; exit 1; fi
+          OLD="$VERSION"
+          while git rev-parse -q --verify "refs/tags/v$VERSION" > /dev/null; do
+            VERSION="${VERSION%.*}.$(( ${VERSION##*.} + 1 ))"
+          done
+          if [ "$VERSION" != "$OLD" ]; then
+            sed -i "/^## Version:/s/$OLD/$VERSION/" FlyTimes.toc
+            sed -i "/^FTT.VERSION/s/$OLD/$VERSION/" Locale.lua
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Version $VERSION"
+            git push
+          fi
+          echo "tag=v$VERSION" >> $GITHUB_OUTPUT
+          echo "name=FlyTimes $VERSION" >> $GITHUB_OUTPUT
+          echo "sha=$(git rev-parse HEAD)" >> $GITHUB_OUTPUT
 
       - name: ZIP csomag elkészítése
         run: |
@@ -39,6 +54,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.version.outputs.tag }}
+          target_commitish: ${{ steps.version.outputs.sha }}
           name: ${{ steps.version.outputs.name }}
           draft: false
           prerelease: false
