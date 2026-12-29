@@ -53,6 +53,31 @@ local function InitDB()
         FlyTimesDB.showEstimate = false
         FlyTimesDB.estimateOff108 = true
     end
+    -- 1.2.3: the server now flies the shortest route. Throw away the routes read
+    -- before that, and the times measured on the old, longer ones. (The flight
+    -- map fills liveRoutes again whenever it is opened.)
+    if not FlyTimesDB.shortest123 then
+        FlyTimesDB.shortest123 = true
+        FlyTimesDB.liveRoutes = nil
+        local all = FTT.FlightDB and FTT.FlightDB["CLASSIC"]
+        for _, faction in pairs(all or {}) do
+            for from, dests in pairs(faction) do
+                for to, seconds in pairs(dests) do
+                    local key = shortName(from) .. "_to_" .. shortName(to)
+                    local e = FlyTimesDB.measured[key]
+                    if e and (e.count or 0) > 0 and (e.total / e.count > seconds * 1.08 + 5
+                            or (e.max or 0) > e.last * 1.05) then
+                        if e.last <= seconds * 1.08 + 5 then
+                            -- the latest flight already took the new route
+                            e.total, e.count, e.min, e.max = e.last, 1, e.last, e.last
+                        else
+                            FlyTimesDB.measured[key] = nil
+                        end
+                    end
+                end
+            end
+        end
+    end
 end
 
 InitDB()
@@ -111,7 +136,7 @@ local function GetMeasuredTime(fromName, toName)
     if not FlyTimesDB.measured then return nil end
     local key = GetMeasurementKey(fromName, toName)
     local entry = FlyTimesDB.measured[key]
-    if not entry or entry.count < 2 then return nil end
+    if not entry or (entry.count < 2 and not entry.changed) then return nil end
     return entry.total / entry.count
 end
 
@@ -123,6 +148,11 @@ local function SaveMeasurement(fromName, toName, seconds)
     if not entry then
         entry = { total = 0, count = 0, last = 0, min = seconds, max = seconds }
         FlyTimesDB.measured[key] = entry
+    end
+    -- more than 5% off the average: the route has changed, start over
+    if entry.count > 0 and math.abs(seconds - entry.total / entry.count) > entry.total / entry.count * 0.05 then
+        entry.total, entry.count, entry.min, entry.max = 0, 0, seconds, seconds
+        entry.changed = true
     end
     entry.total = entry.total + seconds
     entry.count = entry.count + 1

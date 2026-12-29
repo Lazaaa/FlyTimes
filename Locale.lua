@@ -7,7 +7,7 @@ FTT.L = FTT.L or {}
 local L = FTT.L
 
 FTT.AUTHOR = "Kharon"
-FTT.VERSION = "1.2.2"
+FTT.VERSION = "1.2.3"
 
 -- Get client locale
 local locale = GetLocale()
